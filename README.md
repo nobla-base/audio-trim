@@ -8,7 +8,7 @@ An intelligent audio editor where **everything is possible by prompting**. The A
 
 [![Audelle demo preview — click to watch the full 1:34 video](marketing/demo-preview.gif)](marketing/Audelle_Promo_1080p.mp4)
 
-▶ **[Watch the full demo — 1:34, 1080p, sound on](marketing/Audelle_Promo_1080p.mp4)** · **[Try Audelle in your browser →](https://audelle.vercel.app)**
+▶ **[Full demo — 1:34, 1080p, sound on (MP4, 17.9 MB)](marketing/Audelle_Promo_1080p.mp4)** · **[Try Audelle in your browser →](https://audelle.vercel.app)**
 
 Smart editing by prompt, stems & drum kits, Fix My Recording, the manual editor and the browser-first workflow — in 94 seconds.
 
