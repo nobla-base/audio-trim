@@ -1,0 +1,1225 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "id": "s01_hook",
+      "text": "Editing audio shouldn't feel like piloting a spaceship. But most audio software still looks like this.",
+      "mp3": "C:\\Lohit\\software\\audio-trim\\marketing\\vo\\s01_hook.mp3",
+      "duration": 5.69,
+      "words": [
+        {
+          "text": "Editing",
+          "offset": 0.1,
+          "duration": 0.369
+        },
+        {
+          "text": "audio",
+          "offset": 0.481,
+          "duration": 0.357
+        },
+        {
+          "text": "shouldn't",
+          "offset": 0.862,
+          "duration": 0.31
+        },
+        {
+          "text": "feel",
+          "offset": 1.183,
+          "duration": 0.238
+        },
+        {
+          "text": "like",
+          "offset": 1.433,
+          "duration": 0.143
+        },
+        {
+          "text": "piloting",
+          "offset": 1.588,
+          "duration": 0.44
+        },
+        {
+          "text": "a",
+          "offset": 2.04,
+          "duration": 0.036
+        },
+        {
+          "text": "spaceship",
+          "offset": 2.088,
+          "duration": 0.56
+        },
+        {
+          "text": "But",
+          "offset": 2.99,
+          "duration": 0.179
+        },
+        {
+          "text": "most",
+          "offset": 3.181,
+          "duration": 0.298
+        },
+        {
+          "text": "audio",
+          "offset": 3.49,
+          "duration": 0.333
+        },
+        {
+          "text": "software",
+          "offset": 3.836,
+          "duration": 0.476
+        },
+        {
+          "text": "still",
+          "offset": 4.324,
+          "duration": 0.262
+        },
+        {
+          "text": "looks",
+          "offset": 4.598,
+          "duration": 0.202
+        },
+        {
+          "text": "like",
+          "offset": 4.812,
+          "duration": 0.143
+        },
+        {
+          "text": "this",
+          "offset": 4.967,
+          "duration": 0.357
+        }
+      ]
+    },
+    {
+      "id": "s02_problem",
+      "text": "Reaper and desktop studios are powerful tools. They also come with a maze of menus, plugins and eight-hour tutorials. For a new artist, that's where ideas go to die.",
+      "mp3": "C:\\Lohit\\software\\audio-trim\\marketing\\vo\\s02_problem.mp3",
+      "duration": 9.79,
+      "words": [
+        {
+          "text": "Reaper",
+          "offset": 0.1,
+          "duration": 0.429
+        },
+        {
+          "text": "and",
+          "offset": 0.54,
+          "duration": 0.083
+        },
+        {
+          "text": "desktop",
+          "offset": 0.636,
+          "duration": 0.476
+        },
+        {
+          "text": "studios",
+          "offset": 1.124,
+          "duration": 0.512
+        },
+        {
+          "text": "are",
+          "offset": 1.66,
+          "duration": 0.143
+        },
+        {
+          "text": "powerful",
+          "offset": 1.814,
+          "duration": 0.512
+        },
+        {
+          "text": "tools",
+          "offset": 2.338,
+          "duration": 0.429
+        },
+        {
+          "text": "They",
+          "offset": 3.11,
+          "duration": 0.19
+        },
+        {
+          "text": "also",
+          "offset": 3.312,
+          "duration": 0.274
+        },
+        {
+          "text": "come",
+          "offset": 3.598,
+          "duration": 0.179
+        },
+        {
+          "text": "with",
+          "offset": 3.788,
+          "duration": 0.119
+        },
+        {
+          "text": "a",
+          "offset": 3.919,
+          "duration": 0.036
+        },
+        {
+          "text": "maze",
+          "offset": 3.967,
+          "duration": 0.321
+        },
+        {
+          "text": "of",
+          "offset": 4.3,
+          "duration": 0.071
+        },
+        {
+          "text": "menus",
+          "offset": 4.383,
+          "duration": 0.571
+        },
+        {
+          "text": "plugins",
+          "offset": 5.062,
+          "duration": 0.452
+        },
+        {
+          "text": "and",
+          "offset": 5.538,
+          "duration": 0.107
+        },
+        {
+          "text": "eight-hour",
+          "offset": 5.657,
+          "duration": 0.357
+        },
+        {
+          "text": "tutorials",
+          "offset": 6.026,
+          "duration": 0.69
+        },
+        {
+          "text": "For",
+          "offset": 7.062,
+          "duration": 0.19
+        },
+        {
+          "text": "a",
+          "offset": 7.264,
+          "duration": 0.036
+        },
+        {
+          "text": "new",
+          "offset": 7.312,
+          "duration": 0.202
+        },
+        {
+          "text": "artist",
+          "offset": 7.526,
+          "duration": 0.417
+        },
+        {
+          "text": "that's",
+          "offset": 8.133,
+          "duration": 0.155
+        },
+        {
+          "text": "where",
+          "offset": 8.3,
+          "duration": 0.131
+        },
+        {
+          "text": "ideas",
+          "offset": 8.443,
+          "duration": 0.44
+        },
+        {
+          "text": "go",
+          "offset": 8.895,
+          "duration": 0.131
+        },
+        {
+          "text": "to",
+          "offset": 9.038,
+          "duration": 0.071
+        },
+        {
+          "text": "die",
+          "offset": 9.121,
+          "duration": 0.31
+        }
+      ]
+    },
+    {
+      "id": "s03_reveal",
+      "text": "Meet Audelle. An A I audio editor that runs right in your browser. No download. No sign up. No setup.",
+      "mp3": "C:\\Lohit\\software\\audio-trim\\marketing\\vo\\s03_reveal.mp3",
+      "duration": 7.22,
+      "words": [
+        {
+          "text": "Meet",
+          "offset": 0.1,
+          "duration": 0.238
+        },
+        {
+          "text": "Audelle",
+          "offset": 0.35,
+          "duration": 0.381
+        },
+        {
+          "text": "An",
+          "offset": 1.074,
+          "duration": 0.19
+        },
+        {
+          "text": "A",
+          "offset": 1.276,
+          "duration": 0.179
+        },
+        {
+          "text": "I",
+          "offset": 1.467,
+          "duration": 0.167
+        },
+        {
+          "text": "audio",
+          "offset": 1.645,
+          "duration": 0.381
+        },
+        {
+          "text": "editor",
+          "offset": 2.038,
+          "duration": 0.274
+        },
+        {
+          "text": "that",
+          "offset": 2.324,
+          "duration": 0.19
+        },
+        {
+          "text": "runs",
+          "offset": 2.526,
+          "duration": 0.226
+        },
+        {
+          "text": "right",
+          "offset": 2.764,
+          "duration": 0.214
+        },
+        {
+          "text": "in",
+          "offset": 2.99,
+          "duration": 0.071
+        },
+        {
+          "text": "your",
+          "offset": 3.074,
+          "duration": 0.095
+        },
+        {
+          "text": "browser",
+          "offset": 3.181,
+          "duration": 0.464
+        },
+        {
+          "text": "No",
+          "offset": 3.99,
+          "duration": 0.238
+        },
+        {
+          "text": "download",
+          "offset": 4.24,
+          "duration": 0.536
+        },
+        {
+          "text": "No",
+          "offset": 5.121,
+          "duration": 0.238
+        },
+        {
+          "text": "sign",
+          "offset": 5.371,
+          "duration": 0.31
+        },
+        {
+          "text": "up",
+          "offset": 5.693,
+          "duration": 0.179
+        },
+        {
+          "text": "No",
+          "offset": 6.217,
+          "duration": 0.238
+        },
+        {
+          "text": "setup",
+          "offset": 6.467,
+          "duration": 0.405
+        }
+      ]
+    },
+    {
+      "id": "s04_smart",
+      "text": "Instead of clicking through menus, you just type. Trim the intro. Set the tempo to one hundred and twenty-eight. Plain English becomes a real edit in seconds.",
+      "mp3": "C:\\Lohit\\software\\audio-trim\\marketing\\vo\\s04_smart.mp3",
+      "duration": 8.78,
+      "words": [
+        {
+          "text": "Instead",
+          "offset": 0.1,
+          "duration": 0.417
+        },
+        {
+          "text": "of",
+          "offset": 0.529,
+          "duration": 0.071
+        },
+        {
+          "text": "clicking",
+          "offset": 0.612,
+          "duration": 0.321
+        },
+        {
+          "text": "through",
+          "offset": 0.945,
+          "duration": 0.131
+        },
+        {
+          "text": "menus",
+          "offset": 1.088,
+          "duration": 0.452
+        },
+        {
+          "text": "you",
+          "offset": 1.779,
+          "duration": 0.06
+        },
+        {
+          "text": "just",
+          "offset": 1.85,
+          "duration": 0.19
+        },
+        {
+          "text": "type",
+          "offset": 2.052,
+          "duration": 0.333
+        },
+        {
+          "text": "Trim",
+          "offset": 2.729,
+          "duration": 0.286
+        },
+        {
+          "text": "the",
+          "offset": 3.026,
+          "duration": 0.083
+        },
+        {
+          "text": "intro",
+          "offset": 3.121,
+          "duration": 0.405
+        },
+        {
+          "text": "Set",
+          "offset": 3.871,
+          "duration": 0.226
+        },
+        {
+          "text": "the",
+          "offset": 4.11,
+          "duration": 0.071
+        },
+        {
+          "text": "tempo",
+          "offset": 4.193,
+          "duration": 0.31
+        },
+        {
+          "text": "to",
+          "offset": 4.514,
+          "duration": 0.131
+        },
+        {
+          "text": "one",
+          "offset": 4.657,
+          "duration": 0.179
+        },
+        {
+          "text": "hundred",
+          "offset": 4.848,
+          "duration": 0.333
+        },
+        {
+          "text": "and",
+          "offset": 5.193,
+          "duration": 0.083
+        },
+        {
+          "text": "twenty-eight",
+          "offset": 5.288,
+          "duration": 0.548
+        },
+        {
+          "text": "Plain",
+          "offset": 6.181,
+          "duration": 0.321
+        },
+        {
+          "text": "English",
+          "offset": 6.526,
+          "duration": 0.298
+        },
+        {
+          "text": "becomes",
+          "offset": 6.836,
+          "duration": 0.369
+        },
+        {
+          "text": "a",
+          "offset": 7.217,
+          "duration": 0.048
+        },
+        {
+          "text": "real",
+          "offset": 7.276,
+          "duration": 0.298
+        },
+        {
+          "text": "edit",
+          "offset": 7.586,
+          "duration": 0.179
+        },
+        {
+          "text": "in",
+          "offset": 7.776,
+          "duration": 0.083
+        },
+        {
+          "text": "seconds",
+          "offset": 7.871,
+          "duration": 0.56
+        }
+      ]
+    },
+    {
+      "id": "s05_stems",
+      "text": "Drop in a full song and pull it apart: vocals, drums, bass, everything else. Or just type, add trap drums, and a beat plays along in time and key. No fader required.",
+      "mp3": "C:\\Lohit\\software\\audio-trim\\marketing\\vo\\s05_stems.mp3",
+      "duration": 11.35,
+      "words": [
+        {
+          "text": "Drop",
+          "offset": 0.1,
+          "duration": 0.345
+        },
+        {
+          "text": "in",
+          "offset": 0.457,
+          "duration": 0.048
+        },
+        {
+          "text": "a",
+          "offset": 0.517,
+          "duration": 0.048
+        },
+        {
+          "text": "full",
+          "offset": 0.576,
+          "duration": 0.25
+        },
+        {
+          "text": "song",
+          "offset": 0.838,
+          "duration": 0.417
+        },
+        {
+          "text": "and",
+          "offset": 1.279,
+          "duration": 0.083
+        },
+        {
+          "text": "pull",
+          "offset": 1.374,
+          "duration": 0.202
+        },
+        {
+          "text": "it",
+          "offset": 1.588,
+          "duration": 0.06
+        },
+        {
+          "text": "apart",
+          "offset": 1.66,
+          "duration": 0.369
+        },
+        {
+          "text": "vocals",
+          "offset": 2.398,
+          "duration": 0.476
+        },
+        {
+          "text": "drums",
+          "offset": 3.136,
+          "duration": 0.488
+        },
+        {
+          "text": "bass",
+          "offset": 3.886,
+          "duration": 0.369
+        },
+        {
+          "text": "everything",
+          "offset": 4.576,
+          "duration": 0.333
+        },
+        {
+          "text": "else",
+          "offset": 4.921,
+          "duration": 0.286
+        },
+        {
+          "text": "Or",
+          "offset": 5.55,
+          "duration": 0.143
+        },
+        {
+          "text": "just",
+          "offset": 5.705,
+          "duration": 0.226
+        },
+        {
+          "text": "type",
+          "offset": 5.943,
+          "duration": 0.274
+        },
+        {
+          "text": "add",
+          "offset": 6.598,
+          "duration": 0.095
+        },
+        {
+          "text": "trap",
+          "offset": 6.705,
+          "duration": 0.274
+        },
+        {
+          "text": "drums",
+          "offset": 6.99,
+          "duration": 0.429
+        },
+        {
+          "text": "and",
+          "offset": 7.621,
+          "duration": 0.095
+        },
+        {
+          "text": "a",
+          "offset": 7.729,
+          "duration": 0.048
+        },
+        {
+          "text": "beat",
+          "offset": 7.788,
+          "duration": 0.238
+        },
+        {
+          "text": "plays",
+          "offset": 8.038,
+          "duration": 0.31
+        },
+        {
+          "text": "along",
+          "offset": 8.36,
+          "duration": 0.274
+        },
+        {
+          "text": "in",
+          "offset": 8.645,
+          "duration": 0.095
+        },
+        {
+          "text": "time",
+          "offset": 8.752,
+          "duration": 0.31
+        },
+        {
+          "text": "and",
+          "offset": 9.086,
+          "duration": 0.119
+        },
+        {
+          "text": "key",
+          "offset": 9.217,
+          "duration": 0.321
+        },
+        {
+          "text": "No",
+          "offset": 9.883,
+          "duration": 0.274
+        },
+        {
+          "text": "fader",
+          "offset": 10.169,
+          "duration": 0.31
+        },
+        {
+          "text": "required",
+          "offset": 10.49,
+          "duration": 0.512
+        }
+      ]
+    },
+    {
+      "id": "s06_clean",
+      "text": "Recorded in a noisy room? Audelle measures the damage: noise, clipping, level. Then it repairs it in one click, and shows you exactly what it fixed.",
+      "mp3": "C:\\Lohit\\software\\audio-trim\\marketing\\vo\\s06_clean.mp3",
+      "duration": 8.78,
+      "words": [
+        {
+          "text": "Recorded",
+          "offset": 0.1,
+          "duration": 0.429
+        },
+        {
+          "text": "in",
+          "offset": 0.54,
+          "duration": 0.071
+        },
+        {
+          "text": "a",
+          "offset": 0.624,
+          "duration": 0.024
+        },
+        {
+          "text": "noisy",
+          "offset": 0.66,
+          "duration": 0.357
+        },
+        {
+          "text": "room",
+          "offset": 1.029,
+          "duration": 0.226
+        },
+        {
+          "text": "Audelle",
+          "offset": 1.598,
+          "duration": 0.381
+        },
+        {
+          "text": "measures",
+          "offset": 2.002,
+          "duration": 0.286
+        },
+        {
+          "text": "the",
+          "offset": 2.3,
+          "duration": 0.095
+        },
+        {
+          "text": "damage",
+          "offset": 2.407,
+          "duration": 0.464
+        },
+        {
+          "text": "noise",
+          "offset": 3.098,
+          "duration": 0.452
+        },
+        {
+          "text": "clipping",
+          "offset": 3.705,
+          "duration": 0.417
+        },
+        {
+          "text": "level",
+          "offset": 4.395,
+          "duration": 0.286
+        },
+        {
+          "text": "Then",
+          "offset": 5.026,
+          "duration": 0.202
+        },
+        {
+          "text": "it",
+          "offset": 5.24,
+          "duration": 0.06
+        },
+        {
+          "text": "repairs",
+          "offset": 5.312,
+          "duration": 0.381
+        },
+        {
+          "text": "it",
+          "offset": 5.705,
+          "duration": 0.095
+        },
+        {
+          "text": "in",
+          "offset": 5.812,
+          "duration": 0.095
+        },
+        {
+          "text": "one",
+          "offset": 5.919,
+          "duration": 0.179
+        },
+        {
+          "text": "click",
+          "offset": 6.11,
+          "duration": 0.357
+        },
+        {
+          "text": "and",
+          "offset": 6.776,
+          "duration": 0.048
+        },
+        {
+          "text": "shows",
+          "offset": 6.836,
+          "duration": 0.286
+        },
+        {
+          "text": "you",
+          "offset": 7.133,
+          "duration": 0.107
+        },
+        {
+          "text": "exactly",
+          "offset": 7.252,
+          "duration": 0.536
+        },
+        {
+          "text": "what",
+          "offset": 7.8,
+          "duration": 0.131
+        },
+        {
+          "text": "it",
+          "offset": 7.943,
+          "duration": 0.06
+        },
+        {
+          "text": "fixed",
+          "offset": 8.014,
+          "duration": 0.429
+        }
+      ]
+    },
+    {
+      "id": "s07_manual",
+      "text": "And if you want full control, there's a complete manual editor right here, with every trim, fade and gain.",
+      "mp3": "C:\\Lohit\\software\\audio-trim\\marketing\\vo\\s07_manual.mp3",
+      "duration": 5.95,
+      "words": [
+        {
+          "text": "And",
+          "offset": 0.1,
+          "duration": 0.179
+        },
+        {
+          "text": "if",
+          "offset": 0.29,
+          "duration": 0.083
+        },
+        {
+          "text": "you",
+          "offset": 0.386,
+          "duration": 0.083
+        },
+        {
+          "text": "want",
+          "offset": 0.481,
+          "duration": 0.143
+        },
+        {
+          "text": "full",
+          "offset": 0.636,
+          "duration": 0.155
+        },
+        {
+          "text": "control",
+          "offset": 0.802,
+          "duration": 0.488
+        },
+        {
+          "text": "there's",
+          "offset": 1.469,
+          "duration": 0.143
+        },
+        {
+          "text": "a",
+          "offset": 1.624,
+          "duration": 0.06
+        },
+        {
+          "text": "complete",
+          "offset": 1.695,
+          "duration": 0.429
+        },
+        {
+          "text": "manual",
+          "offset": 2.136,
+          "duration": 0.536
+        },
+        {
+          "text": "editor",
+          "offset": 2.683,
+          "duration": 0.31
+        },
+        {
+          "text": "right",
+          "offset": 3.005,
+          "duration": 0.19
+        },
+        {
+          "text": "here",
+          "offset": 3.207,
+          "duration": 0.286
+        },
+        {
+          "text": "with",
+          "offset": 3.731,
+          "duration": 0.143
+        },
+        {
+          "text": "every",
+          "offset": 3.945,
+          "duration": 0.214
+        },
+        {
+          "text": "trim",
+          "offset": 4.171,
+          "duration": 0.381
+        },
+        {
+          "text": "fade",
+          "offset": 4.874,
+          "duration": 0.25
+        },
+        {
+          "text": "and",
+          "offset": 5.136,
+          "duration": 0.119
+        },
+        {
+          "text": "gain",
+          "offset": 5.267,
+          "duration": 0.333
+        }
+      ]
+    },
+    {
+      "id": "s08_speed",
+      "text": "What takes twenty minutes of menu-diving by hand, takes seconds here.",
+      "mp3": "C:\\Lohit\\software\\audio-trim\\marketing\\vo\\s08_speed.mp3",
+      "duration": 3.74,
+      "words": [
+        {
+          "text": "What",
+          "offset": 0.1,
+          "duration": 0.19
+        },
+        {
+          "text": "takes",
+          "offset": 0.302,
+          "duration": 0.226
+        },
+        {
+          "text": "twenty",
+          "offset": 0.54,
+          "duration": 0.238
+        },
+        {
+          "text": "minutes",
+          "offset": 0.79,
+          "duration": 0.286
+        },
+        {
+          "text": "of",
+          "offset": 1.088,
+          "duration": 0.071
+        },
+        {
+          "text": "menu-diving",
+          "offset": 1.171,
+          "duration": 0.595
+        },
+        {
+          "text": "by",
+          "offset": 1.779,
+          "duration": 0.155
+        },
+        {
+          "text": "hand",
+          "offset": 1.945,
+          "duration": 0.429
+        },
+        {
+          "text": "takes",
+          "offset": 2.576,
+          "duration": 0.19
+        },
+        {
+          "text": "seconds",
+          "offset": 2.779,
+          "duration": 0.345
+        },
+        {
+          "text": "here",
+          "offset": 3.136,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "id": "s09_noinstall",
+      "text": "Nothing to install. No account. No sign-up screen. Just open your browser and start editing.",
+      "mp3": "C:\\Lohit\\software\\audio-trim\\marketing\\vo\\s09_noinstall.mp3",
+      "duration": 5.9,
+      "words": [
+        {
+          "text": "Nothing",
+          "offset": 0.1,
+          "duration": 0.357
+        },
+        {
+          "text": "to",
+          "offset": 0.469,
+          "duration": 0.071
+        },
+        {
+          "text": "install",
+          "offset": 0.552,
+          "duration": 0.5
+        },
+        {
+          "text": "No",
+          "offset": 1.395,
+          "duration": 0.238
+        },
+        {
+          "text": "account",
+          "offset": 1.645,
+          "duration": 0.357
+        },
+        {
+          "text": "No",
+          "offset": 2.348,
+          "duration": 0.238
+        },
+        {
+          "text": "sign-up",
+          "offset": 2.598,
+          "duration": 0.393
+        },
+        {
+          "text": "screen",
+          "offset": 3.002,
+          "duration": 0.286
+        },
+        {
+          "text": "Just",
+          "offset": 3.633,
+          "duration": 0.298
+        },
+        {
+          "text": "open",
+          "offset": 3.955,
+          "duration": 0.238
+        },
+        {
+          "text": "your",
+          "offset": 4.205,
+          "duration": 0.095
+        },
+        {
+          "text": "browser",
+          "offset": 4.312,
+          "duration": 0.524
+        },
+        {
+          "text": "and",
+          "offset": 4.86,
+          "duration": 0.083
+        },
+        {
+          "text": "start",
+          "offset": 4.955,
+          "duration": 0.262
+        },
+        {
+          "text": "editing",
+          "offset": 5.229,
+          "duration": 0.321
+        }
+      ]
+    },
+    {
+      "id": "s10_who",
+      "text": "Podcasters, content creators, indie artists, film editors. Anyone who works with sound.",
+      "mp3": "C:\\Lohit\\software\\audio-trim\\marketing\\vo\\s10_who.mp3",
+      "duration": 6.0,
+      "words": [
+        {
+          "text": "Podcasters",
+          "offset": 0.1,
+          "duration": 0.845
+        },
+        {
+          "text": "content",
+          "offset": 1.136,
+          "duration": 0.381
+        },
+        {
+          "text": "creators",
+          "offset": 1.529,
+          "duration": 0.536
+        },
+        {
+          "text": "indie",
+          "offset": 2.314,
+          "duration": 0.274
+        },
+        {
+          "text": "artists",
+          "offset": 2.6,
+          "duration": 0.464
+        },
+        {
+          "text": "film",
+          "offset": 3.195,
+          "duration": 0.286
+        },
+        {
+          "text": "editors",
+          "offset": 3.493,
+          "duration": 0.44
+        },
+        {
+          "text": "Anyone",
+          "offset": 4.276,
+          "duration": 0.405
+        },
+        {
+          "text": "who",
+          "offset": 4.693,
+          "duration": 0.119
+        },
+        {
+          "text": "works",
+          "offset": 4.824,
+          "duration": 0.274
+        },
+        {
+          "text": "with",
+          "offset": 5.11,
+          "duration": 0.119
+        },
+        {
+          "text": "sound",
+          "offset": 5.24,
+          "duration": 0.417
+        }
+      ]
+    },
+    {
+      "id": "s11_cta",
+      "text": "Audelle. Upgrade your sound, bit by bit. Try it free, in your browser, at audelle dot vercel dot app.",
+      "mp3": "C:\\Lohit\\software\\audio-trim\\marketing\\vo\\s11_cta.mp3",
+      "duration": 6.82,
+      "words": [
+        {
+          "text": "Audelle",
+          "offset": 0.1,
+          "duration": 0.44
+        },
+        {
+          "text": "Upgrade",
+          "offset": 0.883,
+          "duration": 0.429
+        },
+        {
+          "text": "your",
+          "offset": 1.324,
+          "duration": 0.071
+        },
+        {
+          "text": "sound",
+          "offset": 1.407,
+          "duration": 0.44
+        },
+        {
+          "text": "bit",
+          "offset": 2.193,
+          "duration": 0.131
+        },
+        {
+          "text": "by",
+          "offset": 2.336,
+          "duration": 0.167
+        },
+        {
+          "text": "bit",
+          "offset": 2.514,
+          "duration": 0.286
+        },
+        {
+          "text": "Try",
+          "offset": 3.145,
+          "duration": 0.262
+        },
+        {
+          "text": "it",
+          "offset": 3.419,
+          "duration": 0.083
+        },
+        {
+          "text": "free",
+          "offset": 3.514,
+          "duration": 0.369
+        },
+        {
+          "text": "in",
+          "offset": 4.05,
+          "duration": 0.083
+        },
+        {
+          "text": "your",
+          "offset": 4.145,
+          "duration": 0.095
+        },
+        {
+          "text": "browser",
+          "offset": 4.252,
+          "duration": 0.476
+        },
+        {
+          "text": "at",
+          "offset": 5.002,
+          "duration": 0.06
+        },
+        {
+          "text": "audelle",
+          "offset": 5.074,
+          "duration": 0.298
+        },
+        {
+          "text": "dot",
+          "offset": 5.383,
+          "duration": 0.19
+        },
+        {
+          "text": "vercel",
+          "offset": 5.586,
+          "duration": 0.369
+        },
+        {
+          "text": "dot",
+          "offset": 5.967,
+          "duration": 0.214
+        },
+        {
+          "text": "app.",
+          "offset": 6.193,
+          "duration": 0.262
+        }
+      ]
+    }
+  ],
+  "total": 80.0
+}

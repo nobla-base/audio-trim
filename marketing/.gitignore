@@ -1,0 +1,46 @@
+# Allow-list: commit only deliverables, sources and the minimal inputs needed to rebuild.
+*
+!.gitignore
+!README.md
+!Audelle_Promo_1080p.mp4
+!demo-preview.gif
+!demo-thumbnail.png
+!post_copy.md
+
+# Renderer / build scripts
+!fetch_fonts.py
+!make_vo.py
+!make_audio.py
+!build_video.py
+!vidlib.py
+!scenes_a.py
+!scenes_b.py
+!scenes_c.py
+!finalize.py
+!make_preview_gif.py
+!make_thumbnail.py
+!timeline.json
+
+# Inputs referenced by the renderer
+!01_home.png
+!shots/
+shots/*
+!shots/clean_loaded.png
+!shots/clean_repaired.png
+!shots/editing_typed.png
+!shots/manual_loaded.png
+!vo/
+vo/*
+!vo/vo_meta.json
+
+# Generated / local-only (never committed)
+audio_mix.wav
+audio_final.wav
+video_silent.mp4
+render.log
+fonts/
+preview/
+verify/
+li/
+clips/
+vo/*.mp3

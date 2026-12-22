@@ -4,6 +4,16 @@ An intelligent audio editor where **everything is possible by prompting**. The A
 
 ---
 
+## 🎬 Watch the demo
+
+[![Audelle demo preview — click to watch the full 1:34 video](marketing/demo-preview.gif)](marketing/Audelle_Promo_1080p.mp4)
+
+▶ **[Watch the full demo — 1:34, 1080p, sound on](marketing/Audelle_Promo_1080p.mp4)** · **[Try Audelle in your browser →](https://audelle.vercel.app)**
+
+Smart editing by prompt, stems & drum kits, Fix My Recording, the manual editor and the browser-first workflow — in 94 seconds.
+
+---
+
 ## Features
 
 ### 🧠 AI Audio Understanding (Core ML)
@@ -102,6 +112,11 @@ audio-trim/
 │   └── utils/
 │
 ├── shared/                          # Shared types, validation, constants
+│
+├── marketing/                       # Promo video (1:34, 1080p) + render pipeline
+│   ├── Audelle_Promo_1080p.mp4
+│   ├── demo-preview.gif
+│   └── ...
 │
 ├── docs/
 │   └── architecture.md
